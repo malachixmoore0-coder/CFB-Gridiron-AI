@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T17:38:59.671Z",
+ "generatedAt": "2026-11-28T18:29:55.897Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -23676,8 +23676,8 @@
    "marketTotal": 50.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 28,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-11-28T17:45Z",
    "result": null
   },
   {
@@ -23699,8 +23699,8 @@
    "marketTotal": 58.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-11-28T18:00Z",
    "result": null
   },
   {
@@ -23722,8 +23722,8 @@
    "marketTotal": 54.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-11-28T18:00Z",
    "result": null
   },
   {
@@ -23745,8 +23745,8 @@
    "marketTotal": 51.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-11-28T18:00Z",
    "result": null
   },
   {
@@ -23768,8 +23768,8 @@
    "marketTotal": 48.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-11-28T18:00Z",
    "result": null
   },
   {
