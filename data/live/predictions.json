@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T23:45:44.310Z",
+ "generatedAt": "2026-11-29T00:02:14.595Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -24356,9 +24356,21 @@
    "marketTotal": 55.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 28,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-11-28T20:30Z",
-   "result": null
+   "result": {
+    "homeScore": 63,
+    "awayScore": 0,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": 36.5,
+    "totalError": -2.4,
+    "brier": 0.0086
+   }
   },
   {
    "id": "401856876",
@@ -24379,9 +24391,21 @@
    "marketTotal": 53.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-11-28T20:30Z",
-   "result": null
+   "result": {
+    "homeScore": 42,
+    "awayScore": 10,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": "over",
+    "ou": "loss",
+    "spreadError": 23.5,
+    "totalError": -10.2,
+    "brier": 0.1076
+   }
   },
   {
    "id": "401858312",
@@ -24402,9 +24426,21 @@
    "marketTotal": 55.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 28,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-11-28T20:30Z",
-   "result": null
+   "result": {
+    "homeScore": 31,
+    "awayScore": 7,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": "over",
+    "ou": "loss",
+    "spreadError": 18.5,
+    "totalError": -25.3,
+    "brier": 0.1444
+   }
   },
   {
    "id": "401858316",
@@ -24448,9 +24484,21 @@
    "marketTotal": 47.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-11-28T20:30Z",
-   "result": null
+   "result": {
+    "homeScore": 26,
+    "awayScore": 27,
+    "winner": "away",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": 7,
+    "totalError": -0.9,
+    "brier": 0.1156
+   }
   },
   {
    "id": "401858543",
@@ -24471,9 +24519,21 @@
    "marketTotal": 45.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-11-28T20:30Z",
-   "result": null
+   "result": {
+    "homeScore": 10,
+    "awayScore": 45,
+    "winner": "away",
+    "suCorrect": true,
+    "atsPick": "home",
+    "ats": "loss",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": -31.5,
+    "totalError": -3.7,
+    "brier": 0.1901
+   }
   },
   {
    "id": "401862839",
@@ -24494,9 +24554,21 @@
    "marketTotal": 44.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-11-28T20:30Z",
-   "result": null
+   "result": {
+    "homeScore": 34,
+    "awayScore": 24,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "home",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": 0.5,
+    "totalError": 3.1,
+    "brier": 0.093
+   }
   },
   {
    "id": "401864550",
@@ -24517,9 +24589,21 @@
    "marketTotal": 51.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-11-28T20:30Z",
-   "result": null
+   "result": {
+    "homeScore": 31,
+    "awayScore": 24,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "home",
+    "ats": "win",
+    "ouPick": "under",
+    "ou": "loss",
+    "spreadError": -5,
+    "totalError": 4,
+    "brier": 0.0697
+   }
   },
   {
    "id": "401866475",
@@ -24540,9 +24624,21 @@
    "marketTotal": 41.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-11-28T20:30Z",
-   "result": null
+   "result": {
+    "homeScore": 13,
+    "awayScore": 16,
+    "winner": "away",
+    "suCorrect": false,
+    "atsPick": "home",
+    "ats": "loss",
+    "ouPick": "over",
+    "ou": "loss",
+    "spreadError": -8,
+    "totalError": -19.9,
+    "brier": 0.3564
+   }
   },
   {
    "id": "401871062",
@@ -24563,9 +24659,21 @@
    "marketTotal": 58.5,
    "predictedAt": "2026-11-28T17:38:59.671Z",
    "updates": 27,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-11-28T20:30Z",
-   "result": null
+   "result": {
+    "homeScore": 14,
+    "awayScore": 28,
+    "winner": "away",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "loss",
+    "spreadError": -14,
+    "totalError": -17.1,
+    "brier": 0.2401
+   }
   },
   {
    "id": "401862843",
@@ -24724,8 +24832,8 @@
    "marketTotal": 42.5,
    "predictedAt": "2026-11-28T23:45:44.310Z",
    "updates": 29,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-11-29T00:00Z",
    "result": null
   },
   {
@@ -24747,8 +24855,8 @@
    "marketTotal": 53.5,
    "predictedAt": "2026-11-28T23:45:44.310Z",
    "updates": 29,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-11-29T00:00Z",
    "result": null
   },
   {

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T23:45:44.310Z",
+ "generatedAt": "2026-11-29T00:02:14.595Z",
  "season": 2026,
  "week": 13,
  "phase": "regular",
@@ -1521,7 +1521,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
    "elo": 1763,
    "talent": 7,
-   "record": "7-4"
+   "record": "7-5"
   },
   {
    "id": "florida-state",
@@ -2302,7 +2302,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
    "elo": 1403,
    "talent": 4.9,
-   "record": "3-8"
+   "record": "3-9"
   },
   {
    "id": "louisville",
@@ -6584,7 +6584,7 @@
    "elo": 1980,
    "talent": 8.3,
    "rank": 8,
-   "record": "10-1"
+   "record": "11-1"
   },
   {
    "id": "army",
@@ -10127,7 +10127,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
    "elo": 1535,
    "talent": 5.7,
-   "record": "6-5"
+   "record": "7-5"
   },
   {
    "id": "temple",
@@ -10926,7 +10926,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
    "elo": 1291,
    "talent": 4.3,
-   "record": "6-5"
+   "record": "6-6"
   },
   {
    "id": "tulsa",
@@ -13715,7 +13715,7 @@
    "elo": 1750,
    "talent": 7,
    "rank": 11,
-   "record": "9-2"
+   "record": "10-2"
   },
   {
    "id": "cincinnati",
@@ -14115,7 +14115,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
    "elo": 1439,
    "talent": 5.2,
-   "record": "6-5"
+   "record": "6-6"
   },
   {
    "id": "colorado",
@@ -19936,7 +19936,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
    "elo": 1337,
    "talent": 4.6,
-   "record": "4-7"
+   "record": "4-8"
   },
   {
    "id": "michigan",
@@ -23078,7 +23078,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
    "elo": 1801,
    "talent": 7.3,
-   "record": "6-5"
+   "record": "7-5"
   },
   {
    "id": "purdue",
@@ -24209,7 +24209,7 @@
    "elo": 1755,
    "talent": 7,
    "rank": 10,
-   "record": "10-1"
+   "record": "10-2"
   },
   {
    "id": "usc",
@@ -24613,7 +24613,7 @@
    "elo": 1787,
    "talent": 7.2,
    "rank": 15,
-   "record": "8-3"
+   "record": "9-3"
   },
   {
    "id": "washington",
@@ -25802,7 +25802,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
    "elo": 1410,
    "talent": 5,
-   "record": "6-5"
+   "record": "6-6"
   },
   {
    "id": "florida-international",
@@ -26581,7 +26581,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
    "elo": 1471,
    "talent": 5.3,
-   "record": "8-3"
+   "record": "9-3"
   },
   {
    "id": "kennesaw-state",
@@ -31291,7 +31291,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/189.png",
    "elo": 1208,
    "talent": 3.8,
-   "record": "3-8"
+   "record": "3-9"
   },
   {
    "id": "buffalo",
@@ -33232,7 +33232,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png",
    "elo": 1091,
    "talent": 3.1,
-   "record": "5-6"
+   "record": "6-6"
   },
   {
    "id": "miami-oh",
@@ -37532,7 +37532,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
    "elo": 1073,
    "talent": 3,
-   "record": "0-11"
+   "record": "1-11"
   },
   {
    "id": "san-jose-state",
@@ -38730,7 +38730,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png",
    "elo": 938,
    "talent": 2.2,
-   "record": "1-10"
+   "record": "1-11"
   },
   {
    "id": "wyoming",
@@ -44106,7 +44106,7 @@
    "elo": 2178,
    "talent": 9.4,
    "rank": 1,
-   "record": "10-1"
+   "record": "11-1"
   },
   {
    "id": "kentucky",
