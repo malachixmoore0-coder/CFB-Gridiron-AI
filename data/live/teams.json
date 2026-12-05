@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T03:07:00.659Z",
+ "generatedAt": "2026-12-05T08:01:49.622Z",
  "season": 2026,
  "week": 14,
  "phase": "regular",
@@ -17238,7 +17238,7 @@
    "elo": 1890,
    "talent": 7.8,
    "rank": 8,
-   "record": "11-1"
+   "record": "11-2"
   },
   {
    "id": "ucf",
@@ -18021,7 +18021,7 @@
    "elo": 1936,
    "talent": 8.1,
    "rank": 2,
-   "record": "12-0"
+   "record": "13-0"
   },
   {
    "id": "west-virginia",
@@ -36742,7 +36742,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
    "elo": 1725,
    "talent": 6.8,
-   "record": "10-2"
+   "record": "11-2"
   },
   {
    "id": "north-dakota-state",
@@ -37142,7 +37142,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
    "elo": 1601,
    "talent": 6.1,
-   "record": "10-2"
+   "record": "10-3"
   },
   {
    "id": "northern-illinois",
@@ -39517,7 +39517,7 @@
    "elo": 1676,
    "talent": 6.5,
    "rank": 23,
-   "record": "10-2"
+   "record": "11-2"
   },
   {
    "id": "colorado-state",
@@ -41009,7 +41009,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
    "elo": 1342,
    "talent": 4.6,
-   "record": "6-6"
+   "record": "6-7"
   },
   {
    "id": "texas-state",
@@ -49981,7 +49981,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
    "elo": 1723,
    "talent": 6.8,
-   "record": "8-4"
+   "record": "9-4"
   },
   {
    "id": "georgia-state",
@@ -51561,7 +51561,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
    "elo": 1549,
    "talent": 5.8,
-   "record": "9-3"
+   "record": "9-4"
   },
   {
    "id": "marshall",

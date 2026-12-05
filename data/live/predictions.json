@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T03:07:00.659Z",
+ "generatedAt": "2026-12-05T08:01:49.622Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -25336,9 +25336,21 @@
    "marketTotal": 50.5,
    "predictedAt": "2026-12-04T22:36:43.314Z",
    "updates": 6,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-05T00:00Z",
-   "result": null
+   "result": {
+    "homeScore": 41,
+    "awayScore": 17,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "home",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": 18.5,
+    "totalError": 3.8,
+    "brier": 0.1444
+   }
   },
   {
    "id": "401869533",
@@ -25359,9 +25371,21 @@
    "marketTotal": 62.5,
    "predictedAt": "2026-12-04T22:36:43.314Z",
    "updates": 11,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-05T01:00Z",
-   "result": null
+   "result": {
+    "homeScore": 34,
+    "awayScore": 33,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": "home",
+    "ats": "loss",
+    "ouPick": null,
+    "ou": null,
+    "spreadError": -2.5,
+    "totalError": 4.3,
+    "brier": 0.1798
+   }
   },
   {
    "id": "401869542",
@@ -25382,9 +25406,21 @@
    "marketTotal": 55.5,
    "predictedAt": "2026-12-04T22:36:43.314Z",
    "updates": 20,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-05T01:00Z",
-   "result": null
+   "result": {
+    "homeScore": 28,
+    "awayScore": 17,
+    "winner": "home",
+    "suCorrect": true,
+    "atsPick": null,
+    "ats": null,
+    "ouPick": "over",
+    "ou": "loss",
+    "spreadError": -6.5,
+    "totalError": -14.7,
+    "brier": 0.0353
+   }
   },
   {
    "id": "401874049",
@@ -25405,9 +25441,21 @@
    "marketTotal": 37.5,
    "predictedAt": "2026-12-04T22:36:43.314Z",
    "updates": 6,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-05T02:00Z",
-   "result": null
+   "result": {
+    "homeScore": 30,
+    "awayScore": 27,
+    "winner": "home",
+    "suCorrect": false,
+    "atsPick": "away",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": 5,
+    "totalError": 9.9,
+    "brier": 0.2873
+   }
   },
   {
    "id": "401858318",
@@ -25425,9 +25473,9 @@
    "spread": -4.5,
    "total": 66.5,
    "marketHomeSpread": -3,
-   "marketTotal": 57.5,
-   "predictedAt": "2026-12-04T22:36:43.314Z",
-   "updates": 19,
+   "marketTotal": 58.5,
+   "predictedAt": "2026-12-05T08:01:49.622Z",
+   "updates": 20,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -25449,8 +25497,8 @@
    "total": 54.6,
    "marketHomeSpread": 7.5,
    "marketTotal": 49.5,
-   "predictedAt": "2026-12-04T22:36:43.314Z",
-   "updates": 11,
+   "predictedAt": "2026-12-05T08:01:49.622Z",
+   "updates": 12,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -25470,10 +25518,10 @@
    "projectedAway": 23.3,
    "spread": -11,
    "total": 57.3,
-   "marketHomeSpread": -7.5,
+   "marketHomeSpread": -8.5,
    "marketTotal": 43.5,
-   "predictedAt": "2026-12-04T22:36:43.314Z",
-   "updates": 6,
+   "predictedAt": "2026-12-05T08:01:49.622Z",
+   "updates": 7,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -25495,8 +25543,8 @@
    "total": 66.1,
    "marketHomeSpread": -4.5,
    "marketTotal": 57.5,
-   "predictedAt": "2026-12-04T22:36:43.314Z",
-   "updates": 6,
+   "predictedAt": "2026-12-05T08:01:49.622Z",
+   "updates": 7,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -25518,8 +25566,8 @@
    "total": 56.2,
    "marketHomeSpread": -14,
    "marketTotal": 38.5,
-   "predictedAt": "2026-12-04T22:36:43.314Z",
-   "updates": 6,
+   "predictedAt": "2026-12-05T08:01:49.622Z",
+   "updates": 7,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -25541,8 +25589,8 @@
    "total": 63.5,
    "marketHomeSpread": -1.5,
    "marketTotal": 40.5,
-   "predictedAt": "2026-12-04T22:36:43.314Z",
-   "updates": 4,
+   "predictedAt": "2026-12-05T08:01:49.622Z",
+   "updates": 5,
    "status": "open",
    "lockedAt": null,
    "result": null
