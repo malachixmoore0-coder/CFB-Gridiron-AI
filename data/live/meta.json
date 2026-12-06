@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-06T00:15:04.741Z",
+ "generatedAt": "2026-12-06T07:48:41.770Z",
  "season": 2026,
  "priorSeason": 2025,
- "currentWeek": 14,
+ "currentWeek": 15,
  "phase": "regular",
  "depthChartsAsOf": null,
  "poll": "AP Top 25",
@@ -32,68 +32,68 @@
    "name": "CFBD schedule & results 2026 (cfbfastR-data)",
    "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2026.csv",
    "ok": true,
-   "fetchedAt": "2026-12-06T00:15:05.173Z"
+   "fetchedAt": "2026-12-06T07:48:41.927Z"
   },
   {
    "name": "CFBD schedule & results 2025 (cfbfastR-data)",
    "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2025.csv",
    "ok": true,
-   "fetchedAt": "2026-12-06T00:15:05.589Z"
+   "fetchedAt": "2026-12-06T07:48:42.170Z"
   },
   {
    "name": "ESPN injuries (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries",
    "ok": true,
-   "fetchedAt": "2026-12-06T00:15:06.445Z"
+   "fetchedAt": "2026-12-06T07:48:42.445Z"
   },
   {
    "name": "ESPN rankings (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
    "ok": true,
-   "fetchedAt": "2026-12-06T00:15:06.498Z"
-  },
-  {
-   "name": "CFBD rosters 2026 (cfbfastR-data)",
-   "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/rosters/csv/cfb_rosters_2026.csv",
-   "ok": true,
-   "fetchedAt": "2026-12-06T00:15:06.568Z"
+   "fetchedAt": "2026-12-06T07:48:42.461Z"
   },
   {
    "name": "ESPN depth charts (probe, best-effort)",
    "url": "https://site.web.api.espn.com/apis/common/v3/sports/football/college-football/teams/103/depthcharts",
    "ok": false,
-   "fetchedAt": "2026-12-06T00:15:07.048Z",
+   "fetchedAt": "2026-12-06T07:48:42.478Z",
    "note": "HTTP 404"
   },
   {
-   "name": "ESPN scoreboard week 14 (best-effort)",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=2&week=14",
+   "name": "CFBD rosters 2026 (cfbfastR-data)",
+   "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/rosters/csv/cfb_rosters_2026.csv",
    "ok": true,
-   "fetchedAt": "2026-12-06T00:15:07.262Z"
+   "fetchedAt": "2026-12-06T07:48:42.717Z"
   },
   {
    "name": "ESPN scoreboard week 15 (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=2&week=15",
    "ok": true,
-   "fetchedAt": "2026-12-06T00:15:07.870Z"
+   "fetchedAt": "2026-12-06T07:48:43.169Z"
   },
   {
-   "name": "ESPN scoreboard week 13 (best-effort)",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=2&week=13",
+   "name": "ESPN scoreboard week 14 (best-effort)",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=2&week=14",
    "ok": true,
-   "fetchedAt": "2026-12-06T00:15:08.480Z"
+   "fetchedAt": "2026-12-06T07:48:43.176Z"
+  },
+  {
+   "name": "ESPN scoreboard week 16 (best-effort)",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=2&week=16",
+   "ok": true,
+   "fetchedAt": "2026-12-06T07:48:43.314Z"
   },
   {
    "name": "sportsdataverse ESPN CFB play-by-play 2026",
    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_cfb_pbp/play_by_play_2026.parquet",
    "ok": true,
-   "fetchedAt": "2026-12-06T00:15:12.926Z"
+   "fetchedAt": "2026-12-06T07:48:43.950Z"
   },
   {
    "name": "sportsdataverse ESPN CFB play-by-play 2025",
    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_cfb_pbp/play_by_play_2025.parquet",
    "ok": true,
-   "fetchedAt": "2026-12-06T00:15:24.568Z"
+   "fetchedAt": "2026-12-06T07:48:52.539Z"
   }
  ],
  "notes": [
