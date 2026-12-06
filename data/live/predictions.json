@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T07:48:41.770Z",
+ "generatedAt": "2026-12-06T17:59:39.477Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -25649,8 +25649,8 @@
    "total": 63.5,
    "marketHomeSpread": -1.5,
    "marketTotal": 38.5,
-   "predictedAt": "2026-12-06T07:48:41.770Z",
-   "updates": 8,
+   "predictedAt": "2026-12-06T17:59:39.477Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null

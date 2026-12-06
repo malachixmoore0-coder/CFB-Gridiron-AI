@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T07:48:41.770Z",
+ "generatedAt": "2026-12-06T17:59:39.477Z",
  "season": 2026,
  "week": 15,
  "phase": "regular",
@@ -3072,9 +3072,9 @@
     "florida-state"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-   "elo": 1996,
+   "elo": 1999,
    "talent": 8.4,
-   "rank": 4,
+   "rank": 6,
    "record": "11-2"
   },
   {
@@ -6249,8 +6249,8 @@
     "passEfficiency": 8.8,
     "rushEfficiency": 8.1,
     "explosiveness": 8.4,
-    "qb": 9.5,
-    "pbwr": 0.569,
+    "qb": 9.48,
+    "pbwr": 0.568,
     "slotEfficiency": 7.8,
     "teSpeed": 4.3,
     "vsFront": {
@@ -6270,8 +6270,8 @@
    },
    "defense": {
     "passDefense": 7.5,
-    "rushDefense": 7.2,
-    "prwr": 0.475,
+    "rushDefense": 7.1,
+    "prwr": 0.474,
     "nickelCorner": 7.7,
     "lbCoverage": 6.6,
     "secondaryAdjust": 4.7,
@@ -6422,7 +6422,7 @@
      "role": "starter",
      "rating": 69,
      "snapPct": 0.95,
-     "pbwr": 0.819,
+     "pbwr": 0.818,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4808993.png",
      "classYear": 4,
@@ -6435,7 +6435,7 @@
      "role": "starter",
      "rating": 69,
      "snapPct": 0.95,
-     "pbwr": 0.819,
+     "pbwr": 0.818,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5083824.png",
      "classYear": 4,
@@ -6582,9 +6582,9 @@
     "duke"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-   "elo": 2019,
-   "talent": 8.6,
-   "rank": 7,
+   "elo": 2016,
+   "talent": 8.5,
+   "rank": 4,
    "record": "12-1"
   },
   {
@@ -9326,7 +9326,7 @@
     "smu"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
-   "elo": 1615,
+   "elo": 1612,
    "talent": 6.2,
    "record": "8-5"
   },
@@ -12113,7 +12113,7 @@
     "texas-state"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-   "elo": 1531,
+   "elo": 1534,
    "talent": 5.7,
    "record": "11-2"
   },
@@ -12955,11 +12955,11 @@
     "qbRunShare": 0.108
    },
    "offense": {
-    "passEfficiency": 4.9,
+    "passEfficiency": 5,
     "rushEfficiency": 4.8,
     "explosiveness": 4.9,
-    "qb": 4.02,
-    "pbwr": 0.672,
+    "qb": 4.03,
+    "pbwr": 0.673,
     "slotEfficiency": 4.1,
     "teSpeed": 6.1,
     "vsFront": {
@@ -12970,18 +12970,18 @@
      "Multiple": 4.8
     },
     "vsCoverage": {
-     "Cover-1": 4.8,
-     "Cover-2": 4,
-     "Cover-3": 4.7,
-     "Quarters": 4,
-     "Cover-2 Man": 4.3
+     "Cover-1": 4.9,
+     "Cover-2": 4.1,
+     "Cover-3": 4.8,
+     "Quarters": 4.1,
+     "Cover-2 Man": 4.4
     }
    },
    "defense": {
     "passDefense": 7.1,
-    "rushDefense": 5.7,
-    "prwr": 0.449,
-    "nickelCorner": 5.3,
+    "rushDefense": 5.8,
+    "prwr": 0.45,
+    "nickelCorner": 5.4,
     "lbCoverage": 6.7,
     "secondaryAdjust": 6.2,
     "blitzRate": 0.336,
@@ -13131,7 +13131,7 @@
      "role": "starter",
      "rating": 81,
      "snapPct": 0.95,
-     "pbwr": 0.922,
+     "pbwr": 0.923,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5092256.png",
      "classYear": 4,
@@ -13144,7 +13144,7 @@
      "role": "starter",
      "rating": 81,
      "snapPct": 0.95,
-     "pbwr": 0.922,
+     "pbwr": 0.923,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4869584.png",
      "classYear": 4,
@@ -13168,7 +13168,7 @@
      "name": "Zavion Hardy",
      "pos": "EDGE",
      "role": "starter",
-     "rating": 64,
+     "rating": 65,
      "snapPct": 0.6,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5294283.png",
@@ -13180,7 +13180,7 @@
      "name": "Kyler Jordan",
      "pos": "EDGE",
      "role": "rotational",
-     "rating": 61,
+     "rating": 62,
      "snapPct": 0.42,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4782658.png",
@@ -13205,7 +13205,7 @@
      "name": "Devonte Tezino",
      "pos": "DT",
      "role": "rotational",
-     "rating": 64,
+     "rating": 65,
      "snapPct": 0.65,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4912039.png",
@@ -13315,7 +13315,7 @@
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
    "elo": 1643,
-   "talent": 6.3,
+   "talent": 6.4,
    "record": "6-6"
   },
   {
@@ -13719,7 +13719,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
    "elo": 1800,
    "talent": 7.3,
-   "rank": 9,
+   "rank": 10,
    "record": "10-2"
   },
   {
@@ -17235,9 +17235,9 @@
     "baylor"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-   "elo": 1891,
+   "elo": 1889,
    "talent": 7.8,
-   "rank": 8,
+   "rank": 9,
    "record": "11-2"
   },
   {
@@ -18018,7 +18018,7 @@
     "utah-state"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-   "elo": 1935,
+   "elo": 1937,
    "talent": 8.1,
    "rank": 2,
    "record": "13-0"
@@ -18842,33 +18842,33 @@
    },
    "offense": {
     "passEfficiency": 8.4,
-    "rushEfficiency": 7.4,
+    "rushEfficiency": 7.3,
     "explosiveness": 9,
-    "qb": 8.99,
-    "pbwr": 0.685,
+    "qb": 8.98,
+    "pbwr": 0.684,
     "slotEfficiency": 7.8,
     "teSpeed": 6.4,
     "vsFront": {
      "4-2-5": 8.1,
      "4-3": 7.8,
-     "3-3-5": 7,
+     "3-3-5": 6.9,
      "3-4": 7.3,
-     "Multiple": 8
+     "Multiple": 7.9
     },
     "vsCoverage": {
-     "Cover-1": 9.2,
-     "Cover-2": 8.8,
-     "Cover-3": 9.3,
-     "Quarters": 8.7,
-     "Cover-2 Man": 9
+     "Cover-1": 9.1,
+     "Cover-2": 8.7,
+     "Cover-3": 9.2,
+     "Quarters": 8.6,
+     "Cover-2 Man": 8.9
     }
    },
    "defense": {
     "passDefense": 7.7,
     "rushDefense": 7.9,
-    "prwr": 0.503,
+    "prwr": 0.502,
     "nickelCorner": 7.1,
-    "lbCoverage": 7,
+    "lbCoverage": 6.9,
     "secondaryAdjust": 3.9,
     "blitzRate": 0.345,
     "takeaways": 6.7
@@ -19017,7 +19017,7 @@
      "role": "starter",
      "rating": 82,
      "snapPct": 0.95,
-     "pbwr": 0.935,
+     "pbwr": 0.934,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4833364.png",
      "classYear": 4,
@@ -19030,7 +19030,7 @@
      "role": "starter",
      "rating": 82,
      "snapPct": 0.95,
-     "pbwr": 0.935,
+     "pbwr": 0.934,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4819239.png",
      "classYear": 4,
@@ -19178,9 +19178,9 @@
     "purdue"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-   "elo": 2052,
-   "talent": 8.8,
-   "rank": 10,
+   "elo": 2046,
+   "talent": 8.7,
+   "rank": 8,
    "record": "11-2"
   },
   {
@@ -22306,7 +22306,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
    "elo": 2051,
    "talent": 8.8,
-   "rank": 20,
+   "rank": 22,
    "record": "8-4"
   },
   {
@@ -22683,7 +22683,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
    "elo": 1921,
    "talent": 8,
-   "rank": 21,
+   "rank": 20,
    "record": "8-4"
   },
   {
@@ -23881,12 +23881,12 @@
     "passEfficiency": 5.4,
     "rushEfficiency": 5.1,
     "explosiveness": 6.4,
-    "qb": 4.88,
-    "pbwr": 0.647,
+    "qb": 4.89,
+    "pbwr": 0.648,
     "slotEfficiency": 5,
     "teSpeed": 4.7,
     "vsFront": {
-     "4-2-5": 4.6,
+     "4-2-5": 4.7,
      "4-3": 6.9,
      "3-3-5": 6.3,
      "3-4": 5.9,
@@ -23903,8 +23903,8 @@
    "defense": {
     "passDefense": 7.7,
     "rushDefense": 6.8,
-    "prwr": 0.448,
-    "nickelCorner": 7,
+    "prwr": 0.449,
+    "nickelCorner": 7.1,
     "lbCoverage": 5.1,
     "secondaryAdjust": 5.1,
     "blitzRate": 0.332,
@@ -24054,7 +24054,7 @@
      "role": "starter",
      "rating": 78,
      "snapPct": 0.95,
-     "pbwr": 0.897,
+     "pbwr": 0.898,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5153612.png",
      "classYear": 4,
@@ -24067,7 +24067,7 @@
      "role": "starter",
      "rating": 78,
      "snapPct": 0.95,
-     "pbwr": 0.897,
+     "pbwr": 0.898,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4910848.png",
      "classYear": 4,
@@ -24212,8 +24212,8 @@
     "usc"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-   "elo": 1657,
-   "talent": 6.4,
+   "elo": 1663,
+   "talent": 6.5,
    "rank": 15,
    "record": "10-3"
   },
@@ -26586,7 +26586,7 @@
     "sam-houston"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
-   "elo": 1515,
+   "elo": 1523,
    "talent": 5.6,
    "record": "10-3"
   },
@@ -27003,19 +27003,19 @@
     "qbRunShare": 0.201
    },
    "offense": {
-    "passEfficiency": 7.5,
+    "passEfficiency": 7.4,
     "rushEfficiency": 7.4,
     "explosiveness": 9,
-    "qb": 7.77,
-    "pbwr": 0.633,
+    "qb": 7.75,
+    "pbwr": 0.632,
     "slotEfficiency": 7.9,
     "teSpeed": 4.9,
     "vsFront": {
      "4-2-5": 7.4,
-     "4-3": 7.7,
-     "3-3-5": 8,
-     "3-4": 7.2,
-     "Multiple": 7.5
+     "4-3": 7.6,
+     "3-3-5": 7.9,
+     "3-4": 7.1,
+     "Multiple": 7.4
     },
     "vsCoverage": {
      "Cover-1": 8,
@@ -27027,13 +27027,13 @@
    },
    "defense": {
     "passDefense": 6.4,
-    "rushDefense": 6.7,
-    "prwr": 0.447,
-    "nickelCorner": 7.5,
-    "lbCoverage": 6.7,
+    "rushDefense": 6.6,
+    "prwr": 0.446,
+    "nickelCorner": 7.4,
+    "lbCoverage": 6.6,
     "secondaryAdjust": 5,
     "blitzRate": 0.329,
-    "takeaways": 6.3
+    "takeaways": 6.2
    },
    "players": [
     {
@@ -27179,7 +27179,7 @@
      "role": "starter",
      "rating": 76,
      "snapPct": 0.95,
-     "pbwr": 0.883,
+     "pbwr": 0.882,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4832770.png",
      "classYear": 4,
@@ -27192,7 +27192,7 @@
      "role": "starter",
      "rating": 76,
      "snapPct": 0.95,
-     "pbwr": 0.883,
+     "pbwr": 0.882,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5296299.png",
      "classYear": 4,
@@ -27363,9 +27363,8 @@
     "james-madison"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
-   "elo": 1801,
-   "talent": 7.3,
-   "rank": 22,
+   "elo": 1793,
+   "talent": 7.2,
    "record": "11-2"
   },
   {
@@ -36740,8 +36739,9 @@
     "new-mexico-state"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-   "elo": 1725,
+   "elo": 1724,
    "talent": 6.8,
+   "rank": 25,
    "record": "11-2"
   },
   {
@@ -37140,7 +37140,7 @@
    ],
    "rivals": [],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
-   "elo": 1601,
+   "elo": 1602,
    "talent": 6.1,
    "record": "10-3"
   },
@@ -39182,29 +39182,29 @@
     "passEfficiency": 8.1,
     "rushEfficiency": 7.3,
     "explosiveness": 6.6,
-    "qb": 8.2,
-    "pbwr": 0.671,
+    "qb": 8.19,
+    "pbwr": 0.67,
     "slotEfficiency": 6.3,
     "teSpeed": 7.9,
     "vsFront": {
-     "4-2-5": 8,
+     "4-2-5": 7.9,
      "4-3": 7.8,
-     "3-3-5": 5.2,
+     "3-3-5": 5.1,
      "3-4": 9.3,
      "Multiple": 7.3
     },
     "vsCoverage": {
-     "Cover-1": 8.8,
-     "Cover-2": 8.5,
-     "Cover-3": 8.9,
-     "Quarters": 8.4,
-     "Cover-2 Man": 8.4
+     "Cover-1": 8.7,
+     "Cover-2": 8.4,
+     "Cover-3": 8.8,
+     "Quarters": 8.3,
+     "Cover-2 Man": 8.3
     }
    },
    "defense": {
     "passDefense": 5.2,
-    "rushDefense": 4.4,
-    "prwr": 0.47,
+    "rushDefense": 4.3,
+    "prwr": 0.469,
     "nickelCorner": 6.3,
     "lbCoverage": 3.5,
     "secondaryAdjust": 4.7,
@@ -39355,7 +39355,7 @@
      "role": "starter",
      "rating": 81,
      "snapPct": 0.95,
-     "pbwr": 0.921,
+     "pbwr": 0.92,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5219117.png",
      "classYear": 4,
@@ -39368,7 +39368,7 @@
      "role": "starter",
      "rating": 81,
      "snapPct": 0.95,
-     "pbwr": 0.921,
+     "pbwr": 0.92,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4870243.png",
      "classYear": 4,
@@ -39514,9 +39514,9 @@
     "nevada"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-   "elo": 1681,
-   "talent": 6.6,
-   "rank": 23,
+   "elo": 1672,
+   "talent": 6.5,
+   "rank": 21,
    "record": "11-2"
   },
   {
@@ -40650,8 +40650,8 @@
     "passEfficiency": 3.9,
     "rushEfficiency": 5,
     "explosiveness": 4.5,
-    "qb": 3.37,
-    "pbwr": 0.585,
+    "qb": 3.38,
+    "pbwr": 0.586,
     "slotEfficiency": 3.5,
     "teSpeed": 5.1,
     "vsFront": {
@@ -40670,14 +40670,14 @@
     }
    },
    "defense": {
-    "passDefense": 5.5,
+    "passDefense": 5.6,
     "rushDefense": 5.5,
-    "prwr": 0.432,
+    "prwr": 0.433,
     "nickelCorner": 4.1,
     "lbCoverage": 5.6,
     "secondaryAdjust": 5.8,
     "blitzRate": 0.285,
-    "takeaways": 5.5
+    "takeaways": 5.6
    },
    "players": [
     {
@@ -40823,7 +40823,7 @@
      "role": "starter",
      "rating": 71,
      "snapPct": 0.95,
-     "pbwr": 0.835,
+     "pbwr": 0.836,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5087318.png",
      "classYear": 4,
@@ -40836,7 +40836,7 @@
      "role": "starter",
      "rating": 71,
      "snapPct": 0.95,
-     "pbwr": 0.835,
+     "pbwr": 0.836,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5096994.png",
      "classYear": 4,
@@ -41007,8 +41007,8 @@
     "fresno-state"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-   "elo": 1337,
-   "talent": 4.5,
+   "elo": 1346,
+   "talent": 4.6,
    "record": "6-7"
   },
   {
@@ -43309,7 +43309,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
    "elo": 1733,
    "talent": 6.9,
-   "rank": 25,
+   "rank": 23,
    "record": "8-4"
   },
   {
@@ -43352,12 +43352,12 @@
     "passEfficiency": 5.8,
     "rushEfficiency": 5.5,
     "explosiveness": 5.4,
-    "qb": 8.12,
-    "pbwr": 0.654,
+    "qb": 8.13,
+    "pbwr": 0.655,
     "slotEfficiency": 6.6,
     "teSpeed": 6.9,
     "vsFront": {
-     "4-2-5": 6.1,
+     "4-2-5": 6.2,
      "4-3": 5.7,
      "3-3-5": 6.1,
      "3-4": 4.7,
@@ -43374,8 +43374,8 @@
    "defense": {
     "passDefense": 5.4,
     "rushDefense": 5.8,
-    "prwr": 0.485,
-    "nickelCorner": 4.1,
+    "prwr": 0.486,
+    "nickelCorner": 4.2,
     "lbCoverage": 5.6,
     "secondaryAdjust": 5.9,
     "blitzRate": 0.324,
@@ -43525,7 +43525,7 @@
      "role": "starter",
      "rating": 79,
      "snapPct": 0.95,
-     "pbwr": 0.904,
+     "pbwr": 0.905,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4870788.png",
      "classYear": 4,
@@ -43538,7 +43538,7 @@
      "role": "starter",
      "rating": 79,
      "snapPct": 0.95,
-     "pbwr": 0.904,
+     "pbwr": 0.905,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4921261.png",
      "classYear": 3,
@@ -43575,7 +43575,7 @@
      "name": "Jalen Wiggins",
      "pos": "EDGE",
      "role": "rotational",
-     "rating": 55,
+     "rating": 56,
      "snapPct": 0.42,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5141747.png",
@@ -43712,7 +43712,7 @@
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
    "elo": 1643,
-   "talent": 6.3,
+   "talent": 6.4,
    "rank": 18,
    "record": "8-4"
   },
@@ -44114,7 +44114,7 @@
     "georgia-tech"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-   "elo": 2293,
+   "elo": 2287,
    "talent": 10,
    "rank": 1,
    "record": "12-1"
@@ -47254,7 +47254,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
    "elo": 1923,
    "talent": 8,
-   "rank": 6,
+   "rank": 7,
    "record": "10-2"
   },
   {
@@ -47634,7 +47634,7 @@
     "texas-tech"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-   "elo": 1990,
+   "elo": 1996,
    "talent": 8.4,
    "rank": 5,
    "record": "10-3"
@@ -49979,7 +49979,7 @@
     "app-state"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
-   "elo": 1769,
+   "elo": 1764,
    "talent": 7.1,
    "record": "9-4"
   },
@@ -51226,9 +51226,9 @@
    "offense": {
     "passEfficiency": 5.3,
     "rushEfficiency": 5.3,
-    "explosiveness": 6.1,
-    "qb": 7.3,
-    "pbwr": 0.561,
+    "explosiveness": 6.2,
+    "qb": 7.31,
+    "pbwr": 0.562,
     "slotEfficiency": 5.3,
     "teSpeed": 8.5,
     "vsFront": {
@@ -51247,10 +51247,10 @@
     }
    },
    "defense": {
-    "passDefense": 7.7,
+    "passDefense": 7.8,
     "rushDefense": 6.6,
-    "prwr": 0.44,
-    "nickelCorner": 5.3,
+    "prwr": 0.441,
+    "nickelCorner": 5.4,
     "lbCoverage": 6,
     "secondaryAdjust": 5.4,
     "blitzRate": 0.354,
@@ -51400,7 +51400,7 @@
      "role": "starter",
      "rating": 68,
      "snapPct": 0.95,
-     "pbwr": 0.811,
+     "pbwr": 0.812,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5089886.png",
      "classYear": 4,
@@ -51413,7 +51413,7 @@
      "role": "starter",
      "rating": 68,
      "snapPct": 0.95,
-     "pbwr": 0.811,
+     "pbwr": 0.812,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5091822.png",
      "classYear": 3,
@@ -51559,8 +51559,8 @@
     "southern-miss"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
-   "elo": 1503,
-   "talent": 5.5,
+   "elo": 1508,
+   "talent": 5.6,
    "record": "9-4"
   },
   {
