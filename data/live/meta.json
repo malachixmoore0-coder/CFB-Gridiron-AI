@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T17:59:39.477Z",
+ "generatedAt": "2026-12-07T00:23:11.696Z",
  "season": 2026,
  "priorSeason": 2025,
  "currentWeek": 15,
@@ -32,68 +32,68 @@
    "name": "CFBD schedule & results 2026 (cfbfastR-data)",
    "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2026.csv",
    "ok": true,
-   "fetchedAt": "2026-12-06T17:59:39.550Z"
+   "fetchedAt": "2026-12-07T00:23:11.811Z"
   },
   {
    "name": "CFBD schedule & results 2025 (cfbfastR-data)",
    "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2025.csv",
    "ok": true,
-   "fetchedAt": "2026-12-06T17:59:39.728Z"
-  },
-  {
-   "name": "ESPN rankings (best-effort)",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
-   "ok": true,
-   "fetchedAt": "2026-12-06T17:59:39.909Z"
-  },
-  {
-   "name": "ESPN depth charts (probe, best-effort)",
-   "url": "https://site.web.api.espn.com/apis/common/v3/sports/football/college-football/teams/103/depthcharts",
-   "ok": false,
-   "fetchedAt": "2026-12-06T17:59:40.051Z",
-   "note": "HTTP 404"
+   "fetchedAt": "2026-12-07T00:23:12.283Z"
   },
   {
    "name": "ESPN injuries (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries",
    "ok": true,
-   "fetchedAt": "2026-12-06T17:59:40.192Z"
+   "fetchedAt": "2026-12-07T00:23:12.590Z"
+  },
+  {
+   "name": "ESPN rankings (best-effort)",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
+   "ok": true,
+   "fetchedAt": "2026-12-07T00:23:12.612Z"
+  },
+  {
+   "name": "ESPN depth charts (probe, best-effort)",
+   "url": "https://site.web.api.espn.com/apis/common/v3/sports/football/college-football/teams/103/depthcharts",
+   "ok": false,
+   "fetchedAt": "2026-12-07T00:23:12.635Z",
+   "note": "HTTP 404"
   },
   {
    "name": "CFBD rosters 2026 (cfbfastR-data)",
    "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/rosters/csv/cfb_rosters_2026.csv",
    "ok": true,
-   "fetchedAt": "2026-12-06T17:59:40.207Z"
-  },
-  {
-   "name": "ESPN scoreboard week 15 (best-effort)",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=2&week=15",
-   "ok": true,
-   "fetchedAt": "2026-12-06T17:59:40.554Z"
-  },
-  {
-   "name": "ESPN scoreboard week 16 (best-effort)",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=2&week=16",
-   "ok": true,
-   "fetchedAt": "2026-12-06T17:59:40.573Z"
+   "fetchedAt": "2026-12-07T00:23:12.856Z"
   },
   {
    "name": "ESPN scoreboard week 14 (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=2&week=14",
    "ok": true,
-   "fetchedAt": "2026-12-06T17:59:40.774Z"
+   "fetchedAt": "2026-12-07T00:23:13.158Z"
+  },
+  {
+   "name": "ESPN scoreboard week 15 (best-effort)",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=2&week=15",
+   "ok": true,
+   "fetchedAt": "2026-12-07T00:23:13.168Z"
+  },
+  {
+   "name": "ESPN scoreboard week 16 (best-effort)",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=2&week=16",
+   "ok": true,
+   "fetchedAt": "2026-12-07T00:23:13.231Z"
   },
   {
    "name": "sportsdataverse ESPN CFB play-by-play 2026",
    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_cfb_pbp/play_by_play_2026.parquet",
    "ok": true,
-   "fetchedAt": "2026-12-06T17:59:41.366Z"
+   "fetchedAt": "2026-12-07T00:23:14.928Z"
   },
   {
    "name": "sportsdataverse ESPN CFB play-by-play 2025",
    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_cfb_pbp/play_by_play_2025.parquet",
    "ok": true,
-   "fetchedAt": "2026-12-06T17:59:48.959Z"
+   "fetchedAt": "2026-12-07T00:23:21.225Z"
   }
  ],
  "notes": [
