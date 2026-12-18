@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:00:27.508Z",
+ "generatedAt": "2026-12-18T19:50:49.983Z",
  "season": 2026,
  "week": 1,
  "phase": "postseason",
@@ -8126,7 +8126,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
    "elo": 1506,
    "talent": 5.5,
-   "record": "8-4"
+   "record": "8-5"
   },
   {
    "id": "memphis",
@@ -30120,7 +30120,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
    "elo": 1535,
    "talent": 5.7,
-   "record": "7-5"
+   "record": "8-5"
   },
   {
    "id": "akron",
