@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T00:30:50.701Z",
+ "generatedAt": "2026-12-21T10:52:59.482Z",
  "season": 2026,
  "priorSeason": 2025,
  "currentWeek": 1,
@@ -32,56 +32,56 @@
    "name": "CFBD schedule & results 2026 (cfbfastR-data)",
    "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2026.csv",
    "ok": true,
-   "fetchedAt": "2026-12-21T00:30:50.854Z"
+   "fetchedAt": "2026-12-21T10:52:59.603Z"
   },
   {
    "name": "CFBD schedule & results 2025 (cfbfastR-data)",
    "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2025.csv",
    "ok": true,
-   "fetchedAt": "2026-12-21T00:30:51.030Z"
+   "fetchedAt": "2026-12-21T10:52:59.696Z"
   },
   {
    "name": "ESPN injuries (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/injuries",
    "ok": true,
-   "fetchedAt": "2026-12-21T00:30:51.345Z"
-  },
-  {
-   "name": "ESPN depth charts (probe, best-effort)",
-   "url": "https://site.web.api.espn.com/apis/common/v3/sports/football/college-football/teams/103/depthcharts",
-   "ok": false,
-   "fetchedAt": "2026-12-21T00:30:51.379Z",
-   "note": "HTTP 404"
+   "fetchedAt": "2026-12-21T10:52:59.981Z"
   },
   {
    "name": "ESPN rankings (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
    "ok": true,
-   "fetchedAt": "2026-12-21T00:30:51.396Z"
+   "fetchedAt": "2026-12-21T10:52:59.984Z"
+  },
+  {
+   "name": "ESPN depth charts (probe, best-effort)",
+   "url": "https://site.web.api.espn.com/apis/common/v3/sports/football/college-football/teams/103/depthcharts",
+   "ok": false,
+   "fetchedAt": "2026-12-21T10:53:00.084Z",
+   "note": "HTTP 404"
   },
   {
    "name": "CFBD rosters 2026 (cfbfastR-data)",
    "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/rosters/csv/cfb_rosters_2026.csv",
    "ok": true,
-   "fetchedAt": "2026-12-21T00:30:51.554Z"
+   "fetchedAt": "2026-12-21T10:53:00.203Z"
   },
   {
    "name": "ESPN scoreboard week 1 (best-effort)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400&dates=2026&seasontype=3&week=1",
    "ok": true,
-   "fetchedAt": "2026-12-21T00:30:51.941Z"
+   "fetchedAt": "2026-12-21T10:53:00.495Z"
   },
   {
    "name": "sportsdataverse ESPN CFB play-by-play 2026",
    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_cfb_pbp/play_by_play_2026.parquet",
    "ok": true,
-   "fetchedAt": "2026-12-21T00:30:52.622Z"
+   "fetchedAt": "2026-12-21T10:53:03.300Z"
   },
   {
    "name": "sportsdataverse ESPN CFB play-by-play 2025",
    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_cfb_pbp/play_by_play_2025.parquet",
    "ok": true,
-   "fetchedAt": "2026-12-21T00:31:01.047Z"
+   "fetchedAt": "2026-12-21T10:53:14.088Z"
   }
  ],
  "notes": [
