@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T10:40:51.789Z",
+ "generatedAt": "2026-12-24T18:56:27.647Z",
  "season": 2026,
  "week": 1,
  "phase": "postseason",
@@ -4671,37 +4671,37 @@
     "qbRunShare": 0.04
    },
    "offense": {
-    "passEfficiency": 5.3,
+    "passEfficiency": 5.4,
     "rushEfficiency": 4.3,
-    "explosiveness": 3.3,
-    "qb": 7.4,
-    "pbwr": 0.562,
+    "explosiveness": 3.4,
+    "qb": 7.44,
+    "pbwr": 0.565,
     "slotEfficiency": 4.8,
     "teSpeed": 6,
     "vsFront": {
-     "4-2-5": 4.6,
+     "4-2-5": 4.7,
      "4-3": 5.1,
      "3-3-5": 6.8,
-     "3-4": 5.1,
+     "3-4": 5.2,
      "Multiple": 4.6
     },
     "vsCoverage": {
-     "Cover-1": 5.7,
-     "Cover-2": 5,
-     "Cover-3": 5.7,
-     "Quarters": 5.1,
-     "Cover-2 Man": 5.2
+     "Cover-1": 5.8,
+     "Cover-2": 5.1,
+     "Cover-3": 5.8,
+     "Quarters": 5.2,
+     "Cover-2 Man": 5.3
     }
    },
    "defense": {
     "passDefense": 3.2,
-    "rushDefense": 3.4,
-    "prwr": 0.384,
+    "rushDefense": 3.5,
+    "prwr": 0.387,
     "nickelCorner": 4.4,
     "lbCoverage": 3.6,
     "secondaryAdjust": 5.7,
     "blitzRate": 0.281,
-    "takeaways": 4
+    "takeaways": 4.1
    },
    "players": [
     {
@@ -4721,7 +4721,7 @@
      "name": "Mike Mitchell Jr.",
      "pos": "QB",
      "role": "depth",
-     "rating": 47,
+     "rating": 48,
      "snapPct": 0.08,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5211073.png",
@@ -4847,7 +4847,7 @@
      "role": "starter",
      "rating": 68,
      "snapPct": 0.95,
-     "pbwr": 0.812,
+     "pbwr": 0.815,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5083579.png",
      "classYear": 4,
@@ -4860,7 +4860,7 @@
      "role": "starter",
      "rating": 68,
      "snapPct": 0.95,
-     "pbwr": 0.812,
+     "pbwr": 0.815,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4685251.png",
      "classYear": 4,
@@ -4897,7 +4897,7 @@
      "name": "Brendan Delaney",
      "pos": "EDGE",
      "role": "rotational",
-     "rating": 49,
+     "rating": 50,
      "snapPct": 0.42,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5219247.png",
@@ -4909,7 +4909,7 @@
      "name": "Zach Rowell",
      "pos": "DT",
      "role": "starter",
-     "rating": 56,
+     "rating": 57,
      "snapPct": 0.65,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4804886.png",
@@ -4921,7 +4921,7 @@
      "name": "Braden Marceau-Olayinka",
      "pos": "DT",
      "role": "rotational",
-     "rating": 54,
+     "rating": 55,
      "snapPct": 0.65,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5125732.png",
@@ -4981,7 +4981,7 @@
      "name": "Aaron Morris",
      "pos": "NCB",
      "role": "starter",
-     "rating": 54,
+     "rating": 55,
      "snapPct": 0.75,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5086468.png",
@@ -5030,8 +5030,8 @@
     "notre-dame"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
-   "elo": 1271,
-   "talent": 4.2,
+   "elo": 1321,
+   "talent": 4.5,
    "record": "8-5"
   },
   {
@@ -11754,37 +11754,37 @@
     "qbRunShare": 0.124
    },
    "offense": {
-    "passEfficiency": 5.9,
+    "passEfficiency": 5.8,
     "rushEfficiency": 6.8,
-    "explosiveness": 5.3,
-    "qb": 7.43,
-    "pbwr": 0.598,
-    "slotEfficiency": 6.6,
-    "teSpeed": 6.8,
+    "explosiveness": 5.2,
+    "qb": 7.39,
+    "pbwr": 0.594,
+    "slotEfficiency": 6.5,
+    "teSpeed": 6.7,
     "vsFront": {
-     "4-2-5": 6.2,
+     "4-2-5": 6.1,
      "4-3": 6.5,
      "3-3-5": 6.1,
      "3-4": 5.9,
      "Multiple": 6
     },
     "vsCoverage": {
-     "Cover-1": 7.2,
-     "Cover-2": 6.5,
-     "Cover-3": 7.2,
-     "Quarters": 6.6,
-     "Cover-2 Man": 6.7
+     "Cover-1": 7.1,
+     "Cover-2": 6.4,
+     "Cover-3": 7.1,
+     "Quarters": 6.5,
+     "Cover-2 Man": 6.6
     }
    },
    "defense": {
     "passDefense": 5.1,
-    "rushDefense": 5.4,
-    "prwr": 0.479,
-    "nickelCorner": 5,
-    "lbCoverage": 6.4,
+    "rushDefense": 5.3,
+    "prwr": 0.475,
+    "nickelCorner": 4.9,
+    "lbCoverage": 6.3,
     "secondaryAdjust": 5.2,
     "blitzRate": 0.301,
-    "takeaways": 5.2
+    "takeaways": 5.1
    },
    "players": [
     {
@@ -11930,7 +11930,7 @@
      "role": "starter",
      "rating": 72,
      "snapPct": 0.95,
-     "pbwr": 0.848,
+     "pbwr": 0.844,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4877630.png",
      "classYear": 4,
@@ -11943,7 +11943,7 @@
      "role": "starter",
      "rating": 72,
      "snapPct": 0.95,
-     "pbwr": 0.848,
+     "pbwr": 0.844,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5297113.png",
      "classYear": 4,
@@ -11980,7 +11980,7 @@
      "name": "Tai Leonard",
      "pos": "EDGE",
      "role": "rotational",
-     "rating": 59,
+     "rating": 57,
      "snapPct": 0.42,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4833601.png",
@@ -12005,7 +12005,7 @@
      "name": "Jusiah Sampleton",
      "pos": "DT",
      "role": "rotational",
-     "rating": 62,
+     "rating": 60,
      "snapPct": 0.65,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5394650.png",
@@ -12113,8 +12113,8 @@
     "texas-state"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-   "elo": 1534,
-   "talent": 5.7,
+   "elo": 1473,
+   "talent": 5.3,
    "record": "11-3"
   },
   {
@@ -26586,7 +26586,7 @@
     "sam-houston"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
-   "elo": 1523,
+   "elo": 1513,
    "talent": 5.6,
    "record": "10-4"
   },
@@ -27006,9 +27006,9 @@
     "passEfficiency": 6.8,
     "rushEfficiency": 7.6,
     "explosiveness": 8.9,
-    "qb": 6.12,
-    "pbwr": 0.641,
-    "slotEfficiency": 7.3,
+    "qb": 6.1,
+    "pbwr": 0.639,
+    "slotEfficiency": 7.2,
     "teSpeed": 4.4,
     "vsFront": {
      "4-2-5": 7.1,
@@ -27027,10 +27027,10 @@
    },
    "defense": {
     "passDefense": 6.3,
-    "rushDefense": 6.1,
-    "prwr": 0.447,
-    "nickelCorner": 7.3,
-    "lbCoverage": 6.6,
+    "rushDefense": 6,
+    "prwr": 0.445,
+    "nickelCorner": 7.2,
+    "lbCoverage": 6.5,
     "secondaryAdjust": 4.7,
     "blitzRate": 0.327,
     "takeaways": 5.9
@@ -27179,7 +27179,7 @@
      "role": "starter",
      "rating": 77,
      "snapPct": 0.95,
-     "pbwr": 0.891,
+     "pbwr": 0.889,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4832770.png",
      "classYear": 4,
@@ -27192,7 +27192,7 @@
      "role": "starter",
      "rating": 77,
      "snapPct": 0.95,
-     "pbwr": 0.891,
+     "pbwr": 0.889,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5296299.png",
      "classYear": 4,
@@ -27216,7 +27216,7 @@
      "name": "Lorenzo Payne",
      "pos": "EDGE",
      "role": "starter",
-     "rating": 66,
+     "rating": 65,
      "snapPct": 0.6,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5382935.png",
@@ -27363,8 +27363,8 @@
     "james-madison"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
-   "elo": 1793,
-   "talent": 7.2,
+   "elo": 1759,
+   "talent": 7,
    "record": "11-3"
   },
   {
@@ -35259,15 +35259,15 @@
     "passEfficiency": 7.5,
     "rushEfficiency": 7.9,
     "explosiveness": 5.9,
-    "qb": 9.01,
-    "pbwr": 0.561,
-    "slotEfficiency": 8.8,
-    "teSpeed": 6.9,
+    "qb": 9.06,
+    "pbwr": 0.565,
+    "slotEfficiency": 8.9,
+    "teSpeed": 7,
     "vsFront": {
      "4-2-5": 7.9,
      "4-3": 8,
      "3-3-5": 8.1,
-     "3-4": 5.4,
+     "3-4": 5.5,
      "Multiple": 7.4
     },
     "vsCoverage": {
@@ -35279,14 +35279,14 @@
     }
    },
    "defense": {
-    "passDefense": 4.8,
-    "rushDefense": 4.6,
-    "prwr": 0.429,
-    "nickelCorner": 4.2,
-    "lbCoverage": 4.8,
+    "passDefense": 4.9,
+    "rushDefense": 4.7,
+    "prwr": 0.433,
+    "nickelCorner": 4.3,
+    "lbCoverage": 4.9,
     "secondaryAdjust": 4.6,
     "blitzRate": 0.293,
-    "takeaways": 4.4
+    "takeaways": 4.5
    },
    "players": [
     {
@@ -35388,7 +35388,7 @@
      "name": "Mason Hayes",
      "pos": "WR",
      "role": "rotational",
-     "rating": 57,
+     "rating": 58,
      "snapPct": 0.42,
      "targetShare": 0.062,
      "tprr": 0.148,
@@ -35416,7 +35416,7 @@
      "name": "Mitchell Blakeslee",
      "pos": "TE",
      "role": "rotational",
-     "rating": 59,
+     "rating": 60,
      "snapPct": 0.4,
      "targetShare": 0.008,
      "tprr": 0.04,
@@ -35432,7 +35432,7 @@
      "role": "starter",
      "rating": 68,
      "snapPct": 0.95,
-     "pbwr": 0.811,
+     "pbwr": 0.815,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5223138.png",
      "classYear": 4,
@@ -35445,7 +35445,7 @@
      "role": "starter",
      "rating": 68,
      "snapPct": 0.95,
-     "pbwr": 0.811,
+     "pbwr": 0.815,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5223146.png",
      "classYear": 4,
@@ -35456,7 +35456,7 @@
      "name": "Connor Vasek",
      "pos": "EDGE",
      "role": "starter",
-     "rating": 58,
+     "rating": 59,
      "snapPct": 0.7,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5388392.png",
@@ -35468,7 +35468,7 @@
      "name": "Muhammad Alcine",
      "pos": "EDGE",
      "role": "starter",
-     "rating": 58,
+     "rating": 59,
      "snapPct": 0.6,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5388391.png",
@@ -35480,7 +35480,7 @@
      "name": "Noah Daniels",
      "pos": "EDGE",
      "role": "rotational",
-     "rating": 55,
+     "rating": 56,
      "snapPct": 0.42,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5388394.png",
@@ -35492,7 +35492,7 @@
      "name": "Andrew Tillett",
      "pos": "DT",
      "role": "starter",
-     "rating": 62,
+     "rating": 63,
      "snapPct": 0.65,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5223158.png",
@@ -35504,7 +35504,7 @@
      "name": "Jayden Oquendo",
      "pos": "DT",
      "role": "rotational",
-     "rating": 62,
+     "rating": 63,
      "snapPct": 0.65,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5223139.png",
@@ -35589,8 +35589,8 @@
     "navy"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-   "elo": 1541,
-   "talent": 5.7,
+   "elo": 1602,
+   "talent": 6.1,
    "record": "10-3"
   },
   {
@@ -36383,36 +36383,36 @@
    },
    "offense": {
     "passEfficiency": 5.2,
-    "rushEfficiency": 6.3,
-    "explosiveness": 7.1,
-    "qb": 5.25,
-    "pbwr": 0.619,
-    "slotEfficiency": 4.2,
+    "rushEfficiency": 6.4,
+    "explosiveness": 7.2,
+    "qb": 5.28,
+    "pbwr": 0.621,
+    "slotEfficiency": 4.3,
     "teSpeed": 8.7,
     "vsFront": {
-     "4-2-5": 5.3,
+     "4-2-5": 5.4,
      "4-3": 6.1,
-     "3-3-5": 4.5,
+     "3-3-5": 4.6,
      "3-4": 7.2,
      "Multiple": 5.7
     },
     "vsCoverage": {
-     "Cover-1": 5.8,
-     "Cover-2": 5.4,
-     "Cover-3": 5.9,
-     "Quarters": 5.3,
-     "Cover-2 Man": 5.6
+     "Cover-1": 5.9,
+     "Cover-2": 5.5,
+     "Cover-3": 6,
+     "Quarters": 5.4,
+     "Cover-2 Man": 5.7
     }
    },
    "defense": {
-    "passDefense": 7.9,
+    "passDefense": 8,
     "rushDefense": 7.3,
-    "prwr": 0.511,
+    "prwr": 0.513,
     "nickelCorner": 6.4,
     "lbCoverage": 5.1,
     "secondaryAdjust": 4.9,
     "blitzRate": 0.358,
-    "takeaways": 9.1
+    "takeaways": 9.2
    },
    "players": [
     {
@@ -36558,7 +36558,7 @@
      "role": "starter",
      "rating": 75,
      "snapPct": 0.95,
-     "pbwr": 0.869,
+     "pbwr": 0.871,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5153704.png",
      "classYear": 4,
@@ -36571,7 +36571,7 @@
      "role": "starter",
      "rating": 75,
      "snapPct": 0.95,
-     "pbwr": 0.869,
+     "pbwr": 0.871,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5157111.png",
      "classYear": 4,
@@ -36608,7 +36608,7 @@
      "name": "Albert Tuakalau",
      "pos": "EDGE",
      "role": "rotational",
-     "rating": 61,
+     "rating": 62,
      "snapPct": 0.42,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5388845.png",
@@ -36742,8 +36742,8 @@
     "new-mexico-state"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-   "elo": 1724,
-   "talent": 6.8,
+   "elo": 1758,
+   "talent": 7,
    "rank": 25,
    "record": "12-2"
   },
@@ -40312,17 +40312,17 @@
     "qbRunShare": 0.075
    },
    "offense": {
-    "passEfficiency": 7.2,
+    "passEfficiency": 7.1,
     "rushEfficiency": 6.1,
     "explosiveness": 6.1,
-    "qb": 8.92,
-    "pbwr": 0.664,
+    "qb": 8.89,
+    "pbwr": 0.661,
     "slotEfficiency": 6.4,
-    "teSpeed": 8.7,
+    "teSpeed": 8.6,
     "vsFront": {
      "4-2-5": 6.9,
      "4-3": 6.9,
-     "3-3-5": 7.4,
+     "3-3-5": 7.3,
      "3-4": 7,
      "Multiple": 6.4
     },
@@ -40335,14 +40335,14 @@
     }
    },
    "defense": {
-    "passDefense": 5,
-    "rushDefense": 5.1,
-    "prwr": 0.474,
-    "nickelCorner": 5.5,
-    "lbCoverage": 4.7,
+    "passDefense": 4.9,
+    "rushDefense": 5,
+    "prwr": 0.471,
+    "nickelCorner": 5.4,
+    "lbCoverage": 4.6,
     "secondaryAdjust": 5.7,
     "blitzRate": 0.313,
-    "takeaways": 5.8
+    "takeaways": 5.7
    },
    "players": [
     {
@@ -40488,7 +40488,7 @@
      "role": "starter",
      "rating": 80,
      "snapPct": 0.95,
-     "pbwr": 0.914,
+     "pbwr": 0.911,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4898202.png",
      "classYear": 4,
@@ -40501,7 +40501,7 @@
      "role": "starter",
      "rating": 80,
      "snapPct": 0.95,
-     "pbwr": 0.914,
+     "pbwr": 0.911,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4907940.png",
      "classYear": 4,
@@ -40525,7 +40525,7 @@
      "name": "Jacob Schuster",
      "pos": "DT",
      "role": "rotational",
-     "rating": 64,
+     "rating": 63,
      "snapPct": 0.65,
      "note": "no production yet · roster order by class",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4700139.png",
@@ -40609,8 +40609,8 @@
     "oregon"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
-   "elo": 1614,
-   "talent": 6.2,
+   "elo": 1564,
+   "talent": 5.9,
    "record": "7-6"
   },
   {
@@ -47684,12 +47684,12 @@
     "passEfficiency": 4.1,
     "rushEfficiency": 5.2,
     "explosiveness": 4.4,
-    "qb": 5.17,
-    "pbwr": 0.608,
-    "slotEfficiency": 4.6,
-    "teSpeed": 4.9,
+    "qb": 5.18,
+    "pbwr": 0.609,
+    "slotEfficiency": 4.7,
+    "teSpeed": 5,
     "vsFront": {
-     "4-2-5": 4.2,
+     "4-2-5": 4.3,
      "4-3": 4.6,
      "3-3-5": 4.9,
      "3-4": 4.8,
@@ -47704,9 +47704,9 @@
     }
    },
    "defense": {
-    "passDefense": 6.6,
+    "passDefense": 6.7,
     "rushDefense": 6.9,
-    "prwr": 0.445,
+    "prwr": 0.446,
     "nickelCorner": 9,
     "lbCoverage": 6.8,
     "secondaryAdjust": 5.2,
@@ -47855,9 +47855,9 @@
      "name": "Wilkin Formby",
      "pos": "OL",
      "role": "starter",
-     "rating": 73,
+     "rating": 74,
      "snapPct": 0.95,
-     "pbwr": 0.858,
+     "pbwr": 0.859,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4899475.png",
      "classYear": 4,
@@ -47868,9 +47868,9 @@
      "name": "Mark Nabou Jr.",
      "pos": "OL",
      "role": "starter",
-     "rating": 73,
+     "rating": 74,
      "snapPct": 0.95,
-     "pbwr": 0.858,
+     "pbwr": 0.859,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4832816.png",
      "classYear": 4,
@@ -48044,7 +48044,7 @@
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
    "elo": 1661,
-   "talent": 6.4,
+   "talent": 6.5,
    "record": "4-8"
   },
   {
@@ -50829,33 +50829,33 @@
     "qbRunShare": 0.309
    },
    "offense": {
-    "passEfficiency": 4.5,
+    "passEfficiency": 4.6,
     "rushEfficiency": 7.3,
     "explosiveness": 6.4,
-    "qb": 6.4,
-    "pbwr": 0.589,
+    "qb": 6.41,
+    "pbwr": 0.59,
     "slotEfficiency": 5.1,
-    "teSpeed": 4.8,
+    "teSpeed": 4.9,
     "vsFront": {
-     "4-2-5": 5.7,
+     "4-2-5": 5.8,
      "4-3": 6.1,
      "3-3-5": 6.2,
      "3-4": 5.6,
      "Multiple": 5.5
     },
     "vsCoverage": {
-     "Cover-1": 6.2,
-     "Cover-2": 6.3,
-     "Cover-3": 6.1,
-     "Quarters": 6.4,
-     "Cover-2 Man": 6.4
+     "Cover-1": 6.3,
+     "Cover-2": 6.4,
+     "Cover-3": 6.2,
+     "Quarters": 6.5,
+     "Cover-2 Man": 6.5
     }
    },
    "defense": {
-    "passDefense": 5.7,
+    "passDefense": 5.8,
     "rushDefense": 5.3,
-    "prwr": 0.403,
-    "nickelCorner": 7.3,
+    "prwr": 0.404,
+    "nickelCorner": 7.4,
     "lbCoverage": 6.2,
     "secondaryAdjust": 5.6,
     "blitzRate": 0.31,
@@ -51005,7 +51005,7 @@
      "role": "starter",
      "rating": 71,
      "snapPct": 0.95,
-     "pbwr": 0.839,
+     "pbwr": 0.84,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4431391.png",
      "classYear": 4,
@@ -51018,7 +51018,7 @@
      "role": "starter",
      "rating": 71,
      "snapPct": 0.95,
-     "pbwr": 0.839,
+     "pbwr": 0.84,
      "note": "roster listing · line usage not tracked",
      "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4917498.png",
      "classYear": 4,
@@ -51189,8 +51189,8 @@
     "arkansas-state"
    ],
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
-   "elo": 1503,
-   "talent": 5.5,
+   "elo": 1513,
+   "talent": 5.6,
    "record": "10-3"
   },
   {
