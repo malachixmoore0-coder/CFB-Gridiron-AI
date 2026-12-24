@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T01:33:59.587Z",
+ "generatedAt": "2026-12-24T05:53:15.129Z",
  "season": 2026,
  "week": 1,
  "phase": "postseason",
@@ -5032,7 +5032,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
    "elo": 1271,
    "talent": 4.2,
-   "record": "7-5"
+   "record": "8-5"
   },
   {
    "id": "syracuse",
@@ -27365,7 +27365,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
    "elo": 1793,
    "talent": 7.2,
-   "record": "11-2"
+   "record": "11-3"
   },
   {
    "id": "middle-tennessee",
@@ -36745,7 +36745,7 @@
    "elo": 1724,
    "talent": 6.8,
    "rank": 25,
-   "record": "11-2"
+   "record": "12-2"
   },
   {
    "id": "north-dakota-state",
@@ -40611,7 +40611,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
    "elo": 1614,
    "talent": 6.2,
-   "record": "7-5"
+   "record": "7-6"
   },
   {
    "id": "san-diego-state",
