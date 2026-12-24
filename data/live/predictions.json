@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:40:52.862Z",
+ "generatedAt": "2026-12-24T23:47:41.604Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -26316,9 +26316,21 @@
    "marketTotal": 45.5,
    "predictedAt": "2026-12-24T18:56:27.647Z",
    "updates": 30,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-24T19:30Z",
-   "result": null
+   "result": {
+    "homeScore": 26,
+    "awayScore": 34,
+    "winner": "away",
+    "suCorrect": true,
+    "atsPick": "away",
+    "ats": "win",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": -3,
+    "totalError": 7.5,
+    "brier": 0.149
+   }
   },
   {
    "id": "401874416",
