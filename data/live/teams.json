@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:08:35.330Z",
+ "generatedAt": "2026-12-24T01:33:59.587Z",
  "season": 2026,
  "week": 1,
  "phase": "postseason",
@@ -12115,7 +12115,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
    "elo": 1534,
    "talent": 5.7,
-   "record": "11-2"
+   "record": "11-3"
   },
   {
    "id": "arizona",
@@ -26588,7 +26588,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
    "elo": 1523,
    "talent": 5.6,
-   "record": "10-3"
+   "record": "10-4"
   },
   {
    "id": "kennesaw-state",
@@ -35591,7 +35591,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
    "elo": 1541,
    "talent": 5.7,
-   "record": "9-3"
+   "record": "10-3"
   },
   {
    "id": "hawaii",
@@ -51191,7 +51191,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
    "elo": 1503,
    "talent": 5.5,
-   "record": "9-3"
+   "record": "10-3"
   },
   {
    "id": "louisiana-tech",
