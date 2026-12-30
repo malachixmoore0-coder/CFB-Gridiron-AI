@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:46:35.988Z",
+ "generatedAt": "2026-12-30T06:49:33.767Z",
  "season": 2026,
  "week": 1,
  "phase": "postseason",
@@ -1120,7 +1120,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
    "elo": 1561,
    "talent": 5.9,
-   "record": "8-4"
+   "record": "8-5"
   },
   {
    "id": "duke",
@@ -14875,7 +14875,7 @@
    "elo": 1567,
    "talent": 5.9,
    "rank": 16,
-   "record": "9-3"
+   "record": "9-4"
   },
   {
    "id": "iowa-state",
@@ -16483,7 +16483,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
    "elo": 1559,
    "talent": 5.9,
-   "record": "8-4"
+   "record": "9-4"
   },
   {
    "id": "tcu",
@@ -22684,7 +22684,7 @@
    "elo": 1921,
    "talent": 8,
    "rank": 20,
-   "record": "8-4"
+   "record": "9-4"
   },
   {
    "id": "penn-state",
