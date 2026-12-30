@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T17:08:50.945Z",
+ "generatedAt": "2026-12-30T23:46:31.456Z",
  "season": 2026,
  "week": 1,
  "phase": "postseason",
@@ -2696,7 +2696,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
    "elo": 1815,
    "talent": 7.3,
-   "record": "8-4"
+   "record": "8-5"
   },
   {
    "id": "miami",
@@ -43314,7 +43314,7 @@
    "elo": 1732,
    "talent": 6.9,
    "rank": 23,
-   "record": "8-4"
+   "record": "9-4"
   },
   {
    "id": "florida",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T17:08:50.945Z",
+ "generatedAt": "2026-12-30T23:46:31.456Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -206,9 +206,21 @@
    "marketTotal": 50.5,
    "predictedAt": "2026-12-30T06:49:33.767Z",
    "updates": 7,
-   "status": "locked",
+   "status": "final",
    "lockedAt": "2026-12-30T16:30Z",
-   "result": null
+   "result": {
+    "homeScore": 61,
+    "awayScore": 17,
+    "winner": "home",
+    "suCorrect": false,
+    "atsPick": "away",
+    "ats": "loss",
+    "ouPick": "over",
+    "ou": "win",
+    "spreadError": 49,
+    "totalError": 18.6,
+    "brier": 0.3758
+   }
   },
   {
    "id": "401874428",
@@ -229,8 +241,8 @@
    "marketTotal": 44.5,
    "predictedAt": "2026-12-30T17:08:50.945Z",
    "updates": 8,
-   "status": "open",
-   "lockedAt": null,
+   "status": "locked",
+   "lockedAt": "2026-12-30T20:00Z",
    "result": null
   },
   {
@@ -248,10 +260,10 @@
    "projectedAway": 35.1,
    "spread": 2.5,
    "total": 67.7,
-   "marketHomeSpread": -1.5,
-   "marketTotal": 62.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "marketHomeSpread": 1.5,
+   "marketTotal": 60.5,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -273,8 +285,8 @@
    "total": 58.4,
    "marketHomeSpread": 2.5,
    "marketTotal": 47.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -296,8 +308,8 @@
    "total": 55.5,
    "marketHomeSpread": -8.5,
    "marketTotal": 48.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -318,9 +330,9 @@
    "spread": 0,
    "total": 66.5,
    "marketHomeSpread": -3.5,
-   "marketTotal": 67.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "marketTotal": 68.5,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -342,8 +354,8 @@
    "total": 55.3,
    "marketHomeSpread": -2.5,
    "marketTotal": 43.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -365,8 +377,8 @@
    "total": 57.3,
    "marketHomeSpread": -10,
    "marketTotal": 43.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -388,8 +400,8 @@
    "total": 61.1,
    "marketHomeSpread": -17.5,
    "marketTotal": 49.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -411,8 +423,8 @@
    "total": 57.5,
    "marketHomeSpread": 3.5,
    "marketTotal": 43.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -434,8 +446,8 @@
    "total": 48.1,
    "marketHomeSpread": 2.5,
    "marketTotal": 38.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -457,8 +469,8 @@
    "total": 59.1,
    "marketHomeSpread": 10.5,
    "marketTotal": 55.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -480,8 +492,8 @@
    "total": 54.2,
    "marketHomeSpread": -10,
    "marketTotal": 44.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -501,10 +513,10 @@
    "projectedAway": 25.5,
    "spread": -9,
    "total": 59.7,
-   "marketHomeSpread": -6.5,
+   "marketHomeSpread": -7,
    "marketTotal": 52.5,
-   "predictedAt": "2026-12-30T17:08:50.945Z",
-   "updates": 8,
+   "predictedAt": "2026-12-30T23:46:31.456Z",
+   "updates": 9,
    "status": "open",
    "lockedAt": null,
    "result": null
