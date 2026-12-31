@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:58:29.083Z",
+ "generatedAt": "2026-12-31T23:43:30.749Z",
  "season": 2026,
  "week": 1,
  "phase": "postseason",
@@ -4632,7 +4632,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
    "elo": 1649,
    "talent": 6.4,
-   "record": "7-5"
+   "record": "7-6"
   },
   {
    "id": "stanford",
@@ -24217,7 +24217,7 @@
    "elo": 1667,
    "talent": 6.5,
    "rank": 15,
-   "record": "10-3"
+   "record": "11-3"
   },
   {
    "id": "usc",
