@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:46:31.456Z",
+ "generatedAt": "2026-12-31T06:00:34.697Z",
  "season": 2026,
  "week": 1,
  "phase": "postseason",
@@ -3075,7 +3075,7 @@
    "elo": 1995,
    "talent": 8.4,
    "rank": 6,
-   "record": "12-2"
+   "record": "12-3"
   },
   {
    "id": "nc-state",
@@ -18021,7 +18021,7 @@
    "elo": 1937,
    "talent": 8.1,
    "rank": 2,
-   "record": "13-0"
+   "record": "14-0"
   },
   {
    "id": "west-virginia",
@@ -23083,7 +23083,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
    "elo": 1782,
    "talent": 7.2,
-   "record": "7-5"
+   "record": "8-5"
   },
   {
    "id": "purdue",
@@ -44511,7 +44511,7 @@
    "logoUrl": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
    "elo": 1563,
    "talent": 5.9,
-   "record": "8-4"
+   "record": "8-5"
   },
   {
    "id": "lsu",
