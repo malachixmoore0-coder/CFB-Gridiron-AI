@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T03:18:40.370Z",
+ "generatedAt": "2027-01-02T06:45:53.212Z",
  "season": 2026,
  "model": {
   "weights": {
@@ -519,8 +519,8 @@
    "total": 48.1,
    "marketHomeSpread": 1.5,
    "marketTotal": 38.5,
-   "predictedAt": "2027-01-01T23:51:38.481Z",
-   "updates": 15,
+   "predictedAt": "2027-01-02T06:45:53.212Z",
+   "updates": 16,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -542,8 +542,8 @@
    "total": 58.1,
    "marketHomeSpread": 3.5,
    "marketTotal": 49.5,
-   "predictedAt": "2027-01-01T23:51:38.481Z",
-   "updates": 15,
+   "predictedAt": "2027-01-02T06:45:53.212Z",
+   "updates": 16,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -563,10 +563,10 @@
    "projectedAway": 31.1,
    "spread": 3.5,
    "total": 59.1,
-   "marketHomeSpread": 11.5,
+   "marketHomeSpread": 13.5,
    "marketTotal": 54.5,
-   "predictedAt": "2027-01-01T23:51:38.481Z",
-   "updates": 15,
+   "predictedAt": "2027-01-02T06:45:53.212Z",
+   "updates": 16,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -588,8 +588,8 @@
    "total": 54.2,
    "marketHomeSpread": -10,
    "marketTotal": 43.5,
-   "predictedAt": "2027-01-01T23:51:38.481Z",
-   "updates": 15,
+   "predictedAt": "2027-01-02T06:45:53.212Z",
+   "updates": 16,
    "status": "open",
    "lockedAt": null,
    "result": null
@@ -609,10 +609,10 @@
    "projectedAway": 25.4,
    "spread": -9,
    "total": 59.6,
-   "marketHomeSpread": -7,
+   "marketHomeSpread": -6.5,
    "marketTotal": 53.5,
-   "predictedAt": "2027-01-01T23:51:38.481Z",
-   "updates": 15,
+   "predictedAt": "2027-01-02T06:45:53.212Z",
+   "updates": 16,
    "status": "open",
    "lockedAt": null,
    "result": null
