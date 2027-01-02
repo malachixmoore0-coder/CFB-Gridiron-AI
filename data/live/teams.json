@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:51:38.481Z",
+ "generatedAt": "2027-01-02T03:18:40.370Z",
  "season": 2026,
  "week": 1,
  "phase": "postseason",
@@ -13721,7 +13721,7 @@
    "elo": 1835,
    "talent": 7.5,
    "rank": 10,
-   "record": "11-2"
+   "record": "11-3"
   },
   {
    "id": "cincinnati",
@@ -44125,7 +44125,7 @@
    "elo": 2278,
    "talent": 10,
    "rank": 1,
-   "record": "12-1"
+   "record": "13-1"
   },
   {
    "id": "kentucky",
